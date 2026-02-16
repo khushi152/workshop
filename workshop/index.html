@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Khushi | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#111;
+            color:#fff;
+            padding:15px 10%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            position:fixed;
+            width:100%;
+            top:0;
+        }
+
+        nav a{
+            color:#fff;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        nav a:hover{
+            color:#ff4b2b;
+        }
+
+        section{
+            padding:100px 10%;
+            min-height:100vh;
+        }
+
+        /* Home Section */
+        .home{
+            background:linear-gradient(to right,#141e30,#243b55);
+            color:#fff;
+            display:flex;
+            align-items:center;
+        }
+
+        .home span{
+            color:#ff4b2b;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:10px 25px;
+            background:#ff4b2b;
+            color:#fff;
+            text-decoration:none;
+            border-radius:25px;
+            margin-top:15px;
+        }
+
+        /* Skills Section */
+        .skills .skill{
+            margin-bottom:20px;
+        }
+
+        .progress{
+            background:#ddd;
+            height:10px;
+            border-radius:10px;
+        }
+
+        .progress div{
+            height:10px;
+            background:#ff4b2b;
+            border-radius:10px;
+        }
+
+        /* Resume Section */
+        .resume-box{
+            background:#fff;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        footer{
+            background:#111;
+            color:#fff;
+            text-align:center;
+            padding:15px;
+        }
+
+        @media(max-width:768px){
+            header{
+                flex-direction:column;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Khushi<span style="color:#ff4b2b;">.</span></h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+    <div>
+        <h1>Hello, I'm <span>Khushi Kushwaha</span></h1>
+        <h3>Full Stack Developer</h3>
+        <p>I create responsive and modern websites using HTML, CSS, JavaScript and Python.</p>
+        <a href="#resume" class="btn">View Resume</a>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <br>
+
+    <div class="skill">
+        <p>HTML</p>
+        <div class="progress"><div style="width:95%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>CSS</p>
+        <div class="progress"><div style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="progress"><div style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Python</p>
+        <div class="progress"><div style="width:85%"></div></div>
+    </div>
+
+</section>
+
+<!-- RESUME -->
+<section class="resume" id="resume">
+    <h2>Resume</h2>
+    <br>
+
+    <div class="resume-box">
+        <h3>Education</h3>
+        <p><strong>Bachelor of Computer Science</strong></p>
+        <p>XYZ University | 2022 - 2025</p>
+    </div>
+
+    <div class="resume-box">
+        <h3>Experience</h3>
+        <p><strong>Frontend Developer Intern</strong></p>
+        <p>ABC Company | 2024</p>
+    </div>
+
+    <div class="resume-box">
+        <h3>Projects</h3>
+        <ul>
+            <li>Food Delivery Website</li>
+            <li>Bank Management System</li>
+            <li>Portfolio Website</li>
+        </ul>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Khushi Kushwaha | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
